@@ -1,0 +1,2022 @@
+{
+  "params": 1,
+  "count": 252,
+  "entries": {
+    "0": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "c85fdc966faef4c84e07eb489ce526e2879ee4c76a4e20857bc5e73976bce6b4",
+      "frames": 41,
+      "ms": 1833,
+      "bytes": 171500
+    },
+    "1": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "24832cad19c413beaa7e4428cafabb7c42c0f367639252588f75fb828815de1f",
+      "frames": 31,
+      "ms": 1292,
+      "bytes": 131667
+    },
+    "2": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "2daa8fc678cccb666f210b141f04f67a1aaa7e81b2fb6d85e8ba38be96992461",
+      "frames": 56,
+      "ms": 2333,
+      "bytes": 271044
+    },
+    "3": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "57e506fd1758872f3cac2ad1fe29f4a55c8708441993882910aad452e541ceba",
+      "frames": 29,
+      "ms": 1208,
+      "bytes": 131340
+    },
+    "4": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "04b2fd866d6cca4a87a9e1d7a4ca3e766c609dcc6c93db3f617ecc0dcec06ac8",
+      "frames": 29,
+      "ms": 1208,
+      "bytes": 144083
+    },
+    "5": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "3095b61530220188951ebd74f007d54ebb83e3353d4feeb91993fab5290ba214",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 334596
+    },
+    "6": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "0c9490b18cf772bffa9b39fc90d995a34f36bf799c14681a917ff94609640d79",
+      "frames": 47,
+      "ms": 2500,
+      "bytes": 193920
+    },
+    "7": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "100c9dedd18c165dd18c38936312d8bf0cde2e682db841389ea4b447deee451b",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 204129
+    },
+    "8": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1d77c08240e0a487671cc1040b102522ce6809f41d5913f02f159a58876f41d5",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 174189
+    },
+    "9": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "4d1ef07594d5658f041442d1f77941ca2924845817b156dde02e717d65cdf7a5",
+      "frames": 38,
+      "ms": 1667,
+      "bytes": 164142
+    },
+    "10": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "264816bbe85909c9ebd9e51d9aaec2bd571b922a191cf115322c62813ebd896c",
+      "frames": 37,
+      "ms": 1542,
+      "bytes": 133368
+    },
+    "11": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "df8bdee6b00a4dd724a90afe13c92325cebec69fea6bb69dbb94cdcb1ade082e",
+      "frames": 36,
+      "ms": 1500,
+      "bytes": 231576
+    },
+    "12": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b02305f43ee1582fd2c135a1594c449e055af74bd854388de637b9befa774754",
+      "frames": 50,
+      "ms": 2083,
+      "bytes": 192910
+    },
+    "13": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "df6ed4e1266b0ce7439b2935c72b659cb74aeef71bd9f7b8aceedafe32d27ba3",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 137161
+    },
+    "14": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "db9293c642117820c8b02c95495e4fcdb7ac87a7fa0516e5e03244e031748ecb",
+      "frames": 51,
+      "ms": 2125,
+      "bytes": 200285
+    },
+    "15": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6ea891dd346545e84276d10f40623accc6d6180775fb82224c114091f6cab15c",
+      "frames": 36,
+      "ms": 1500,
+      "bytes": 142475
+    },
+    "16": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "3bb4c87734fa00fa2425df1119584c1317dc1e816f3ffce52a9efb9d0ad5094e",
+      "frames": 26,
+      "ms": 1083,
+      "bytes": 110683
+    },
+    "18": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "5e63f5ca8a72ba41d1912d56f3a8382bf61810203e801fa01a743823072e8993",
+      "frames": 40,
+      "ms": 1667,
+      "bytes": 205486
+    },
+    "19": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "d871df84e8e6ac7f8c3fc7a50c031de5389e537a664c374596114f8ddb7e251f",
+      "frames": 54,
+      "ms": 2250,
+      "bytes": 263441
+    },
+    "20": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "10f775191e122f3882a4b1f97647a8983b33c5090f28745febce31decec92271",
+      "frames": 56,
+      "ms": 2333,
+      "bytes": 223820
+    },
+    "21": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "705c1fb84cf66d2c637b3372d97ae1b7c12d25ce2cc2d80994e7da270ae2c401",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 121414
+    },
+    "22": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "c00a465505553571b50c2d5147a753337291da27944d82babf48de2231076984",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 172471
+    },
+    "23": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "cce2fabb9defb85a0a79ba163d229a5b8d460a93e5b702bd3f7359451ef84649",
+      "frames": 73,
+      "ms": 3042,
+      "bytes": 260493
+    },
+    "24": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "012208a0b5240a9322ab38697894c64248fe96cc2c8ffd90ef97d5acf1084daa",
+      "frames": 37,
+      "ms": 1833,
+      "bytes": 232155
+    },
+    "25": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "873bac44b8e99d2e42578f060342ee049d8b156795603b6a277bf4ec03f9c81b",
+      "frames": 68,
+      "ms": 2833,
+      "bytes": 242449
+    },
+    "26": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "c4ebe29a522ca37de6b8fa639c4bbb4e15c8392262c55d15027fb699027a22c1",
+      "frames": 41,
+      "ms": 1708,
+      "bytes": 174697
+    },
+    "27": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "742fba601c8a68b675e085e7768fcd2358d76b60a339334c50dc2b306e728055",
+      "frames": 38,
+      "ms": 1583,
+      "bytes": 138518
+    },
+    "28": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ac2a9315a5fd1b3263c4d96231ec6d199c97dd91e7f50b39af0b42315b1911fc",
+      "frames": 29,
+      "ms": 1208,
+      "bytes": 117947
+    },
+    "29": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "24504d1e2d73b62276eb5f5ed39253bf1d314fab43c57605f75c9a915bda32dc",
+      "frames": 40,
+      "ms": 1667,
+      "bytes": 138618
+    },
+    "30": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "2c2ead6947bb28666f03ec6ba1b16c5600cd4dce5988340d63a32cb3bce59aa6",
+      "frames": 23,
+      "ms": 958,
+      "bytes": 112458
+    },
+    "31": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f18b261ecf4a93281e65d3def94f041a4d455a676fa313812f34ebc4b7a8056f",
+      "frames": 38,
+      "ms": 1583,
+      "bytes": 163844
+    },
+    "32": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ec3c63ee1f99db91cbb7327a502353dc59596acada1e16e89e445322a6412428",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 208781
+    },
+    "33": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "fb6ebdbf4279eb9e7efe3dece0ea09e646f69d850892aab6866239cc35d93897",
+      "frames": 40,
+      "ms": 1833,
+      "bytes": 168060
+    },
+    "34": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "991429cbbc7568b47522cedce4d61c72080a080591805e612454f4d3c8cf6437",
+      "frames": 25,
+      "ms": 1042,
+      "bytes": 93890
+    },
+    "35": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ae0f23d5602d1529b8ab613cc4f0ce472da406dcf761b5d27beec49475ad0d38",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 157515
+    },
+    "36": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "384596c1b7786855d061754e8c7638eff445b03179631674da303758f5b5ee5a",
+      "frames": 54,
+      "ms": 2250,
+      "bytes": 158033
+    },
+    "37": {
+      "params": 1,
+      "source": "png",
+      "sha256": "270bb9b42a121ffa430b9da0cfc4ee5c02c89fb24a7429b395a82ed203f5a9f2",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 9101
+    },
+    "38": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "3a71efd445cfad7cdbe455de8ebfb1d01c231a68eaf2d99f1534eafcf7d14fc0",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 205112
+    },
+    "39": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "9bf8b8058b63a7742f34835c8a409f7e2938f65c66f59b3a6de93a743e4e061a",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 275920
+    },
+    "46": {
+      "params": 1,
+      "source": "png",
+      "sha256": "8ed5e39431599f8cc81787be8234a57e76157d33200a968ae579e9e8c1fd661e",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 8125
+    },
+    "49": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a1124e9d11966d646ef66f0f09d885c83d01b41dbbce88d69d36ae00742bddbc",
+      "frames": 18,
+      "ms": 750,
+      "bytes": 63550
+    },
+    "53": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "2d3c492a35ed520795d3ce6ae0ca42fa8328adc5038673db50790d507ff5ef06",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 105371
+    },
+    "56": {
+      "params": 1,
+      "source": "png",
+      "sha256": "6d8951ea42146c3396320306974c1f479a09cd86536dbd9cdee18789894a143e",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 5750
+    },
+    "59": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "fef05e5771994926b177a56f2aba74312a5a6bd639bea978072cc723561d8a04",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 75897
+    },
+    "60": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e7f379a7fd0ce96e28d3ebb10ef9647cbdb4863e356ce024e32b3fa207ce1ce4",
+      "frames": 40,
+      "ms": 1667,
+      "bytes": 144965
+    },
+    "63": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "cc53b06e5f501b8c6c7968a56b873ff019ac8287bfd9057fe389a9f3f2915384",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 209258
+    },
+    "64": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f6eb168ada2b6a777a4119aad2681cdb53928dc17d1a7333a3db2db658b5d305",
+      "frames": 52,
+      "ms": 2167,
+      "bytes": 142746
+    },
+    "66": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a6259852b25ba1edcbf05b8df36f2373d62b81f527221fd646a1ea7588bdd2be",
+      "frames": 52,
+      "ms": 2167,
+      "bytes": 100931
+    },
+    "67": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "54dea14bcc24bfdad34e97750b68dadc80f22c941a931d63af0c4b668e62e57b",
+      "frames": 51,
+      "ms": 2667,
+      "bytes": 90562
+    },
+    "74": {
+      "params": 1,
+      "source": "png",
+      "sha256": "bed094b6f87af7912d2c36fa278131c0576b52004ab76e3e20e788fb27cedad1",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7960
+    },
+    "75": {
+      "params": 1,
+      "source": "png",
+      "sha256": "991ed99956f65073969d32e9f2b812e1165ccae52ef2213b7ea0908152d425fe",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7303
+    },
+    "76": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6c5f4dc5d26be92d5a58a1a927c2f6e5caab47792e7324c28972a11a6c322ec8",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 135731
+    },
+    "77": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "83409919631772a7bd7f51caa7156baac8dd6b39ad8441b74c6483b0dd826051",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 54214
+    },
+    "78": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "3a79efdef4c4875ab2800b24b61a500f27ebc82b165fb76392ef2580f0351fea",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 57585
+    },
+    "79": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "dfa98c585fb77d83ea157302bfba3daafbd82fb9cf614b7fb64bbac21760e070",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 155552
+    },
+    "89": {
+      "params": 1,
+      "source": "png",
+      "sha256": "429ab0225472a07693333ea2c5aac5e9d1be9ebd49f63d0827f3cf1a2df60054",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 6985
+    },
+    "96": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e94dbca0fb8cf4984cd85db559e9b462351926871c061db8bf312eb12a05fa2b",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 146922
+    },
+    "97": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "3c7782ae3c5fc27ceb01dcef6d4084ac54dd5faa476859c1bb631cf9b01ebeed",
+      "frames": 84,
+      "ms": 3500,
+      "bytes": 374179
+    },
+    "98": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "bcd3f8c9061b752eb188718d4502455bcb37850a7786cf734044e6dba87e1179",
+      "frames": 14,
+      "ms": 583,
+      "bytes": 59847
+    },
+    "99": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "39872308846bbada02993b185b4ba5e27b1c45c70f32a02ad2eaa12d15276b69",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 284885
+    },
+    "100": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "5344b258bd682dff58f6079c264a08acc16d7b03ec75ef1b181c4358ce129722",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 340707
+    },
+    "101": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "4c264a592b3831fec85e3a7f8def01fcd61b1db7a32501d63ce7f1651bfaeadb",
+      "frames": 25,
+      "ms": 1042,
+      "bytes": 112039
+    },
+    "102": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "92718269286b09aab3d20aba0848ed4ddd7a59b05ce1b4e6a11a6ada2b692891",
+      "frames": 61,
+      "ms": 2542,
+      "bytes": 229772
+    },
+    "103": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6c88517c4917031e6742c2ed80656884304f7d866f033fd412afe35d3158ae6e",
+      "frames": 61,
+      "ms": 2542,
+      "bytes": 236955
+    },
+    "104": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "868394e61731522ae332edd98c19c740d25c0bf39a8289d4dfad5664ebeb65a3",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 350987
+    },
+    "105": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "dbf6ff75df31252c38be0f560377057e04705eb8979ba09c7b91cfb0ea4fb504",
+      "frames": 16,
+      "ms": 667,
+      "bytes": 66694
+    },
+    "106": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "245b298ffd373fcfca0be58ae53fd2842204e77e1597c1afe6e3a9cd8fd248b3",
+      "frames": 64,
+      "ms": 2667,
+      "bytes": 240085
+    },
+    "107": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1ff0e30e60aa3118a16c515c4dbf5bc25ac86516734cdecfe03692bed9da69ef",
+      "frames": 52,
+      "ms": 2167,
+      "bytes": 183833
+    },
+    "108": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "7e2f84c9133134b48a2e51612e9e51aed6c534cf398ad3a8d6e8892330f4bd4c",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 128108
+    },
+    "109": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e12726d0132ca4122013497486823e36505afd89c76938bfb89b99c60f96d3ca",
+      "frames": 34,
+      "ms": 1417,
+      "bytes": 147697
+    },
+    "110": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "709c286f7c9a0b62be790b723e1f522c7ed76aead4143ee8f5b2591ed1d636a4",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 192086
+    },
+    "111": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1154d8bbc23cccb21eaa9841e1549df738dc02b7e958aa5fd92e79c9a50929ce",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 125075
+    },
+    "112": {
+      "params": 1,
+      "source": "png",
+      "sha256": "0236d7f7c36b5c86a5c5f024bd468be85c3c590df2cd52fe3be1bed926307de6",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 6129
+    },
+    "114": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "0762b47d06ac8b05a987fae6f56a0bd4c217bffb2ab95779e398f4aaf4ee6209",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 160884
+    },
+    "116": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "7717f84cdd7d1eb075b84f929e7e87ecb88d19412b09cc28d82e3d41206432f1",
+      "frames": 28,
+      "ms": 1167,
+      "bytes": 73465
+    },
+    "118": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "5d0f1f42adea85b82db67cab28519c50fdccb70c3f50b5204344d09a9252d4b7",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 59400
+    },
+    "119": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "5d6192bca48fee20f49c7dc168140bf010610a1a8acd6a2b63b266e6ca811023",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 57851
+    },
+    "120": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1e237bf6dbbf54e13be37516890bda37c999fa77a65d37f4a3037061393080a8",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 69401
+    },
+    "121": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "2d9786f471eed6cf5ae2d50ca7c8eb06c92a7200f72efab6a88c3b6094b37d00",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 64475
+    },
+    "123": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "396b82634a39c4110a41f29a1fff4598d60fac89b713ec0f10bf26aaa1a2ecaf",
+      "frames": 20,
+      "ms": 833,
+      "bytes": 49223
+    },
+    "124": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "749fcb18098e1a54f24b7f7478c57271bbfcc5e0f8e90267ca2ed012f0aede2c",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 68528
+    },
+    "137": {
+      "params": 1,
+      "source": "png",
+      "sha256": "1d87c0f1175943f05029c339e6bb2c2972d1bf249482c34adfd31e771dc00b85",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7960
+    },
+    "144": {
+      "params": 1,
+      "source": "png",
+      "sha256": "51d91ca6b870b8c8fe589afd47b126c52d4e714080a23a882f0188b9085a4935",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7256
+    },
+    "146": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "43853a7c2483f55111341f7db87e3a872dc8dc25cb23c2fe1ef7cc1aba181c5b",
+      "frames": 52,
+      "ms": 2167,
+      "bytes": 88536
+    },
+    "147": {
+      "params": 1,
+      "source": "png",
+      "sha256": "4aa06b395be6b25e1cfa93641733cb4a1c209b6bb45899533606720f6487557e",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 8140
+    },
+    "169": {
+      "params": 1,
+      "source": "png",
+      "sha256": "63b64c12e24be9d898694abdb50be8ac04cf923e03c2c0b2cc96e408993618e7",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 5607
+    },
+    "171": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "39bcf00b198ef752c041f7da0a33152b9dc79030d8ad5faf2d05970f66ffe1fb",
+      "frames": 20,
+      "ms": 833,
+      "bytes": 126543
+    },
+    "172": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "4bb27db61e57250cdc02ec2b72dbe1f1322f94f377f2d172a633af52de2f0c7a",
+      "frames": 34,
+      "ms": 1667,
+      "bytes": 192960
+    },
+    "173": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1b5bcf46d49ecd6fa33a14c4e2173d6681ceaea17a7adc264a82476383f67f3c",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 322335
+    },
+    "174": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b7eb5f86f5ea9913583c8d37b5b84cd6d00b2b7b3083329c054991d05e331b44",
+      "frames": 38,
+      "ms": 1583,
+      "bytes": 159144
+    },
+    "175": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ca0ffbd8769ffeb86ab3cdc1e9c63ae67d9b3f1e89d1d5b57cacb48cf3f82ac7",
+      "frames": 28,
+      "ms": 1167,
+      "bytes": 119248
+    },
+    "176": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f455daa4e134df94f5a0c991e4a43c76f0559a827cf5382c48d696b7e14d3da2",
+      "frames": 18,
+      "ms": 1000,
+      "bytes": 65897
+    },
+    "177": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "429ab949af3bbf7e443ea8707e11e56e309c74ae103ad6d7eb9a184a81617916",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 190557
+    },
+    "178": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "8213a821649b1bb32d7e99ba87d6c440b0856f2e98234fedddd866c8a49a0544",
+      "frames": 40,
+      "ms": 1667,
+      "bytes": 160260
+    },
+    "179": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "018bdb1fd1f90386daa3831b5982daa12d3815a286538cc6eaefdf7d1af2356a",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 125848
+    },
+    "181": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b087b38c9ca58c211525a179d9fb878532f51727424ba42478890e3d7bf431bd",
+      "frames": 45,
+      "ms": 2000,
+      "bytes": 288359
+    },
+    "182": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "0f700741756caecbf23efe7bb4f5ee391f36b6ad385fe57dd0c1e376e67c9c37",
+      "frames": 44,
+      "ms": 1833,
+      "bytes": 218466
+    },
+    "183": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "8fef23baa6cc973f3c316dbc1644cf9602f9fd9ff4dd5cdc4033ba82ed0993e3",
+      "frames": 15,
+      "ms": 667,
+      "bytes": 76457
+    },
+    "185": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "c0e518e6b533c737dace0676abfde554a7ca86a28a80cbed9e0c21e31ec86c00",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 89741
+    },
+    "187": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "552e130146764992f2732f892383c1fbce985bec2b0d90dcd366113dd50eeba4",
+      "frames": 43,
+      "ms": 1792,
+      "bytes": 120156
+    },
+    "201": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "135c25333cdb890b557537bcba60b63b8a8d47b87fa593fa43d9060fe59d6f08",
+      "frames": 15,
+      "ms": 2200,
+      "bytes": 35660
+    },
+    "212": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e87406cc108c239b1b2039e9e18092db87f6d150b633d76761a93831f1679032",
+      "frames": 24,
+      "ms": 2333,
+      "bytes": 97736
+    },
+    "262": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "fb5a9f7cc35a6cdd4b24fb18a89f968c36fa45378b04ec01de75b33b27d539d4",
+      "frames": 18,
+      "ms": 750,
+      "bytes": 75409
+    },
+    "263": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "7e6afba289f30f1c961106871de605daa1da41a4faba61dbc8c856ec2bda876c",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 317539
+    },
+    "264": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ad112624f9ec6589b4da551ccfaa00c054efa40de0a6d48e6d3028077e99f440",
+      "frames": 50,
+      "ms": 2083,
+      "bytes": 255256
+    },
+    "265": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e5092c4246f2c33c59aa093b39e8fd9414626e862b3753780acbdf46f22080ff",
+      "frames": 42,
+      "ms": 2333,
+      "bytes": 183369
+    },
+    "266": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "31e715d4da40feeff5efcfe60a05837fc6807acd103b518e86a62377f2730452",
+      "frames": 54,
+      "ms": 2250,
+      "bytes": 234369
+    },
+    "267": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "17d15d71fb7ba7bfe07cd5afb65576284171dd403f69462b2f23d8dbd7bd5967",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 275552
+    },
+    "268": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b40bffd0be489bab4fd3ca81480c1a99d8a20470b2c96a26c25c1aff5052a67b",
+      "frames": 58,
+      "ms": 2417,
+      "bytes": 275620
+    },
+    "269": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "4ccff786aac3fc994ecf9f7400f6b64c4b98df278252a04fe8474f330935f978",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 263626
+    },
+    "270": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "661d2220d8a43245416391f72297b3edad7853b835f234963d46d3eae91adb45",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 275005
+    },
+    "271": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "187b7cb57924a257ab72da3b8c30910c3e61daa8fa8434e506e68ad42b7bed8b",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 360486
+    },
+    "272": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "7ffca999cf6f23454b3b62c0a8c48401aac547ef9397a2af820f99f4c98ac218",
+      "frames": 67,
+      "ms": 3000,
+      "bytes": 186089
+    },
+    "273": {
+      "params": 1,
+      "source": "png",
+      "sha256": "964df33299b287f63094a5024541f1305c8864d620e151ac300d085acf1707db",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7405
+    },
+    "277": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "4a27fcbb1f47ded10c688702df033cde4f6ce498e2f64d1b977da5265925debe",
+      "frames": 16,
+      "ms": 667,
+      "bytes": 109909
+    },
+    "281": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "8e23a7a40642847d7b650590d023e797e7780dadad55bb432aff6d351787473a",
+      "frames": 14,
+      "ms": 583,
+      "bytes": 52978
+    },
+    "282": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b629a88255d94d22867c62e77d1925f4de8d4381d4e0714361a885ee2ff5a7a1",
+      "frames": 33,
+      "ms": 1500,
+      "bytes": 122392
+    },
+    "283": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f478173b5d58da4ea9afb68722063b22bcd3442143f7cb78d866d55c8ef2ca7e",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 197338
+    },
+    "284": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "fad5d7709dfbaf2ea9bb6024f46c99363b8908b652026e1cd4576187e207b398",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 278742
+    },
+    "285": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "0f6418423f60c3069cf41d0466be5adb438cd9adfb9416462dacbe6868df04cc",
+      "frames": 20,
+      "ms": 833,
+      "bytes": 99113
+    },
+    "286": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "95eeaab161cc86ecd05053efcdb508894a7de1dca88b7c95a61a505c68bb804e",
+      "frames": 58,
+      "ms": 2417,
+      "bytes": 256934
+    },
+    "287": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "79802511dd8cb54487857122d5f3f2e5ab7a71ab72d553854e1d7bcab820591d",
+      "frames": 53,
+      "ms": 2500,
+      "bytes": 238459
+    },
+    "289": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b03f6883140dba395e7a362793537d0a1a2ea69c6d06cc97649e69bbcc131cf5",
+      "frames": 37,
+      "ms": 2333,
+      "bytes": 186196
+    },
+    "293": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f37c80875ce3c3676510fdd8fd52b8f39e134c572991a145e1b8ec4bb0453295",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 335565
+    },
+    "294": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "dd4324cc39241d9dd47d1d50fed9c47ab68fcd44db52ba5842e4df1137773fe4",
+      "frames": 16,
+      "ms": 667,
+      "bytes": 90173
+    },
+    "295": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f9300aa8732634e837d1e46efcdf77c66b71e75b069f298de082325de1327e4a",
+      "frames": 67,
+      "ms": 2792,
+      "bytes": 342884
+    },
+    "297": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "357b729e9bd1e7dae8989b525a061eede0771ecff1792f2349153f60f7ae528d",
+      "frames": 34,
+      "ms": 1583,
+      "bytes": 119664
+    },
+    "298": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f0c415a756818058fe38c8ca6916c653bbe609fe4e7d11ec03e43522ba892b63",
+      "frames": 49,
+      "ms": 2042,
+      "bytes": 191175
+    },
+    "299": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "bfa92b4e39a8e0e11534652755c4c3e6cd17070e75082567fd628e43df5e4f63",
+      "frames": 37,
+      "ms": 2125,
+      "bytes": 174704
+    },
+    "300": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e63b137d1113d939f08afe6c5ab3f65297d8b129cf8d30992275fadbb609292f",
+      "frames": 64,
+      "ms": 2667,
+      "bytes": 251307
+    },
+    "302": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e319f92c6c832099aad7851144d80f263c1c84e311f1f91e0aea6dc01f7678a6",
+      "frames": 58,
+      "ms": 2417,
+      "bytes": 288518
+    },
+    "303": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a7a757bc7086f42d32ac3fb4f7e72da169748f8b5cbce23dc0e1feef99e75dc5",
+      "frames": 58,
+      "ms": 2417,
+      "bytes": 288171
+    },
+    "305": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "cc4b562e7cb6e65a8940daf9cbe62820037dc17af99465df3f3bb47bc2390876",
+      "frames": 34,
+      "ms": 1417,
+      "bytes": 147253
+    },
+    "306": {
+      "params": 1,
+      "source": "png",
+      "sha256": "e51e7275dbf4ca5159d069cf8a662a3cb27e9881f4e0637b596c0ba725838942",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 8759
+    },
+    "307": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ba86442f0d3c6d02e03c09157e866205316ba777dda314fade142a73a0afdc31",
+      "frames": 16,
+      "ms": 667,
+      "bytes": 87982
+    },
+    "311": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "2a0daad90c3bd00097717a934818f616d45f79de491fd0b63811d259d9deb9a5",
+      "frames": 16,
+      "ms": 667,
+      "bytes": 104971
+    },
+    "312": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "aceb4eb6b7bd60cf0b7aa9b23e1b655c557db730f6f2dcd6f68e0570556e7237",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 104374
+    },
+    "314": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e3a703f04283b9e89fc05c4dd8afac1ea69aabde350ac55bd15e7c6e8e2dd46f",
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 100234
+    },
+    "317": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "cdbc663304ef1677458599209178fcc028156e68f3b27c8cfed2318b0b0f7469",
+      "frames": 64,
+      "ms": 2667,
+      "bytes": 397337
+    },
+    "318": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "295964c456a6b83303f97ab47ad2fbdc93808c94765a89de55ae5179a0876ccd",
+      "frames": 58,
+      "ms": 2417,
+      "bytes": 294022
+    },
+    "319": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "71e64d700b573033caef594c70ebb339c74ea19eeeabfca2bd33b3f1e8ceead3",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 232264
+    },
+    "320": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f177479eb4e504516c80831fcdaad856ab125fd0f46638e8d4c3322b0e5fc767",
+      "frames": 36,
+      "ms": 1500,
+      "bytes": 179187
+    },
+    "323": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f49303aa7c4710e70184e805ef187bffe10128b62bdb69ebb5937cdcc0c6b210",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 257308
+    },
+    "324": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "70cbf6935eabca39dea534055f7f6cb8ad95430aca801709916dacf008dadfeb",
+      "frames": 108,
+      "ms": 4667,
+      "bytes": 544834
+    },
+    "325": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e183323214fd1c65370fb3d8003ac0b7309b05776a5dd806495534b85ac4fd9d",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 419333
+    },
+    "326": {
+      "params": 1,
+      "source": "png",
+      "sha256": "65adca245df63d8ac94bdbb0a141a7c4f9daf46f69e39c090d55c1ae96904919",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 8481
+    },
+    "333": {
+      "params": 1,
+      "source": "png",
+      "sha256": "3f634b19b2a4b01bc768448571f049c14529d16cae64a2e4786d4182dd30bae8",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7173
+    },
+    "334": {
+      "params": 1,
+      "source": "png",
+      "sha256": "83331d8d69885c0046e6bfb2e5af6358589d8c5f93b8505b4266580d64a8c199",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 9036
+    },
+    "336": {
+      "params": 1,
+      "source": "png",
+      "sha256": "9bd525d4b655a1be994ce35d2da5f9c8fdab9a23f35ddcf8e5445f16463c8346",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 10630
+    },
+    "337": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e6d69994371a4c49fd5afef8b25f5c7879e7a34751fcd86449391095302dcfda",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 325993
+    },
+    "338": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b534bbcbb125b25ccd550c1cff59e236d9a987ad66dc873f401ecd2c5c7c8ee8",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 382738
+    },
+    "339": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "5061c5bb8dcd7d3b83694d8716ca0edee3d1c43a01a04111b54a660bf5c763f2",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 231663
+    },
+    "341": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "46d4678ccfc2ec5760107a7d4a354828c091dab245597a2055050adccd4c2f1a",
+      "frames": 69,
+      "ms": 2875,
+      "bytes": 357245
+    },
+    "342": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e998bcdbacb9b5f33be0690a9930313dd1d0432a353da406e13b1062a753783b",
+      "frames": 92,
+      "ms": 3833,
+      "bytes": 492899
+    },
+    "343": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e08109bb754bf0c6385a700e4df91d2c8b2732ae713fa7fa4cfa49927ca15d3a",
+      "frames": 44,
+      "ms": 2000,
+      "bytes": 184204
+    },
+    "345": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "df303f3eac3dc3c57349b8a565a2e9a12ba719c0292d4f0c09558afe0eef4cf0",
+      "frames": 71,
+      "ms": 2958,
+      "bytes": 379261
+    },
+    "346": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "302dc53c0f599d16d7c4ea3d69c4d1cb89fb2a6ac67cbd456fc885a7ec12d29a",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 221916
+    },
+    "347": {
+      "params": 1,
+      "source": "png",
+      "sha256": "7d76887f25cf38d7b3eaa2fd67493e7e06c4c6bd8dc8e7641ec114a8b436c38b",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7780
+    },
+    "349": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a6cc2ac4066eff5691adeabf9d7423a63666409265d3c100f5fcba2367d352d8",
+      "frames": 69,
+      "ms": 3000,
+      "bytes": 358037
+    },
+    "350": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "945d5f2381bd57d3b32cd1ba1bf1ecee4f267f49a3f24aa9cbebfe3e1d332cde",
+      "frames": 57,
+      "ms": 2417,
+      "bytes": 293798
+    },
+    "351": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "5fbf41b092aba2bf3fc2f875b94cd1eb9dead959317557e33cd20ed02fc37f18",
+      "frames": 56,
+      "ms": 2333,
+      "bytes": 274218
+    },
+    "352": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6fa9b46036b0fce5e6c7b38eb3135d7399934bd7b62069db0e01cfd8ccdb4c51",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 298972
+    },
+    "353": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "479c77bb514210dc19643f162eed8cf9099aad3072b318989338c3beac406879",
+      "frames": 64,
+      "ms": 2667,
+      "bytes": 283978
+    },
+    "354": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "7dc96248c8e123b4f65d4edcd0e3bbe321bd0e00e80a22e03e6e0d777dff934a",
+      "frames": 65,
+      "ms": 2708,
+      "bytes": 325964
+    },
+    "355": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a292a679dfd7bb5233eefced003153ef88362cd9e26288a7fe474b0f0e11000b",
+      "frames": 47,
+      "ms": 1958,
+      "bytes": 204331
+    },
+    "356": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "d23ed30fc7bd8a21fb3aacd20f2e14f0a929560d9ddda74caf60500bac501988",
+      "frames": 66,
+      "ms": 2750,
+      "bytes": 370043
+    },
+    "357": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b1b7bfb77d71ae5b345a6bed5045ae836c35fe95f33560d39658068d5f9c5128",
+      "frames": 62,
+      "ms": 2583,
+      "bytes": 209857
+    },
+    "358": {
+      "params": 1,
+      "source": "png",
+      "sha256": "c2303aa1c628d047273fa7d58dd9580cd999b7a91445cf433b274b2d6e4f8a0c",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 5429
+    },
+    "359": {
+      "params": 1,
+      "source": "png",
+      "sha256": "918da76bef17c99e9364e81fe8b27b20a49ee606ff83d7da51b231006cbfd136",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 13411
+    },
+    "360": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "344d64b63161643a5c8ccbbdf2fae10d9c67b9b65ceb6ccf2772a0650ac107ca",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 156812
+    },
+    "361": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "4125e60887b4e03f9c431b3f48456f56f587c5e8de40a4dffdc3dacb15e4029f",
+      "frames": 56,
+      "ms": 2333,
+      "bytes": 147438
+    },
+    "362": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "9b73a9515ade98081637bd5c665b98fb2213bd4e3b184e9b20316b1d0ee5e89b",
+      "frames": 62,
+      "ms": 2583,
+      "bytes": 278530
+    },
+    "363": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "39d58df5591284c6d62c0492ce7ddb34ae36fa9546a84e45aaaf5ce13de92407",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 202184
+    },
+    "364": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a2cd3fb09bdbd9a5aab9039c075d520dfd942e7bdad0a2070ef93e0247f534ea",
+      "frames": 63,
+      "ms": 2625,
+      "bytes": 235854
+    },
+    "365": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "cfc920a907f33b1f5ff060698f6451f20c5b651a192b459eea7aa89c12fcece5",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 228463
+    },
+    "366": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "bb2ea53d567d1ca3da24c236e9e5f1f6087e6e1604e08d4ca349dc48cd496e7a",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 303153
+    },
+    "367": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "54d0dfcb676c3aa529ed3bce03fcf2a219754efaf993dd48a0b7634fbf499932",
+      "frames": 69,
+      "ms": 2875,
+      "bytes": 223601
+    },
+    "368": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6896c625aa44adf87bb50a172bb1e61fece1a900e6d2b1d63913c348195f6751",
+      "frames": 67,
+      "ms": 2792,
+      "bytes": 151953
+    },
+    "369": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "2d813de780b7e8c4317b7cf7e607f2b4e732ddcd10cba2ff6664a55f98c5be12",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 141618
+    },
+    "370": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b3f856ecd83387e276cdb7300fa593c71060cf163ed0e006dc1eeaecebd779c4",
+      "frames": 70,
+      "ms": 2917,
+      "bytes": 298924
+    },
+    "371": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6c0317d306ae2f0d90e417bf9dc06d9cc5dc9d43e28612dfc1114d9952789847",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 146443
+    },
+    "372": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "08b9dea3aefcc49e175e8ce24c60fc5b4ee7f02d749189f115e1b9e53d67fa61",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 186769
+    },
+    "373": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ed957ccfb58c15e2452193d4c2a4d8de5db58fedfcbeb43ce73090ba2a16dadb",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 267678
+    },
+    "374": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e38959187b86f66c818799ab58db2faf5b8ddad620787748d1d11876725691cb",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 185033
+    },
+    "375": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "67c55f4f4f270f5515887fdeb90d325a83e52b77e14f9fe7296678e9647cc10d",
+      "frames": 57,
+      "ms": 2375,
+      "bytes": 126997
+    },
+    "376": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "baefa1e069a2c54f34ca164d64cdd5e0babd2d70c36ee1af27c709e123768e58",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 145676
+    },
+    "377": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "12b3ab12ad8c59924cf6497c8a0e1c8e40644c852cd3a8caf7b3ddc40b63a2e1",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 100045
+    },
+    "378": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "3c9b5a0aec7da3b54b7dac0f7a7484d110de46542173ce7facf0216072663034",
+      "frames": 68,
+      "ms": 3000,
+      "bytes": 169231
+    },
+    "379": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "dcd33479cf8e4a33083da134eca368d518cdb665308d3b654a9a8848ce63bb08",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 196084
+    },
+    "380": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "fe65f6d85211f9c21122f83b9f35c50cb97a6f458122f7bb85f637a1348c780b",
+      "frames": 54,
+      "ms": 2583,
+      "bytes": 130312
+    },
+    "381": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1c768e8422d347955b0ab033e0096efd03356ed36c841d9260b979c11ed94ea1",
+      "frames": 66,
+      "ms": 2792,
+      "bytes": 119661
+    },
+    "382": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "5f965e2e184d68fc559a92c8ffde703a0b472e5eb0e636501e62a85609081911",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 188035
+    },
+    "383": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "20b1015afcb491d07321d5a620836ea1cad93b9608a8c70ef0e11865ba8a7a6f",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 150614
+    },
+    "384": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "cf2a18cf052bdc753f94ff5ee2b91a72e0395e00d715615ecc47eea96f46ed71",
+      "frames": 50,
+      "ms": 2083,
+      "bytes": 194975
+    },
+    "385": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "bac4dded5989888c12bc5bcf041b766b74c17ee946610c290dca33c39786435a",
+      "frames": 44,
+      "ms": 1833,
+      "bytes": 205400
+    },
+    "386": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "c0c98f8cd6bc0b6729a98dfaa641856bdc4b094eec7aea9e3f35a06aa1fe4c1e",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 275968
+    },
+    "387": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f93f304f348bf65f0a7f6dfda55e6969ce2e452fc45a0a2a7f1161534acd8a7d",
+      "frames": 32,
+      "ms": 1333,
+      "bytes": 116373
+    },
+    "388": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a4b8b4d7c5e01b454eb7ade03ea4c509eaee1e352ca8f97b3d394bb8dd028981",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 209648
+    },
+    "389": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "c17cb76bb277e503cf92e870511b40fe1676138c88d1e2b547a9c148786b15cb",
+      "frames": 70,
+      "ms": 2917,
+      "bytes": 211504
+    },
+    "390": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "341f3d51118d97d7dec6435a92a125b03d74293a0479efc57ad5868312b5851c",
+      "frames": 70,
+      "ms": 2917,
+      "bytes": 239238
+    },
+    "391": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "01cf6573019601aef795fb19139d0a7da4e928768d8b1487a2a4d19110479b6a",
+      "frames": 70,
+      "ms": 2917,
+      "bytes": 244703
+    },
+    "392": {
+      "params": 1,
+      "source": "png",
+      "sha256": "97e3bb6df85addb019da02d2f65420c61b3866778ba1028e853a7faa256b2af1",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 8003
+    },
+    "393": {
+      "params": 1,
+      "source": "png",
+      "sha256": "97e3bb6df85addb019da02d2f65420c61b3866778ba1028e853a7faa256b2af1",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 8003
+    },
+    "394": {
+      "params": 1,
+      "source": "png",
+      "sha256": "97e3bb6df85addb019da02d2f65420c61b3866778ba1028e853a7faa256b2af1",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 8003
+    },
+    "395": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "cd3182b9ef9b9f13b065a50976b2c07d1541b40495a108e0ee1ac821d26217c3",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 365735
+    },
+    "396": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "c013ba5c89213a39e2dbd09d0650b3a926b6865abb4cd5f3042c9367339b286c",
+      "frames": 70,
+      "ms": 2917,
+      "bytes": 191643
+    },
+    "397": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b1c647883ad05aa4a7c78056b3bba161fa31308cf6207dd95795f06320f3e1e5",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 312122
+    },
+    "398": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "d273727eecd22258bcdc4e1b6f5252f1893498b949c017cbf6cd99d3eaefcbe7",
+      "frames": 65,
+      "ms": 2708,
+      "bytes": 125593
+    },
+    "399": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ddc73bb27286ea05c0ae019b0a2099d125fa5c4fb6bf175ac38599474124642a",
+      "frames": 55,
+      "ms": 2500,
+      "bytes": 115100
+    },
+    "400": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1b9674a0d984305c4303b5c30d2b6a485612b892312468b5d2cfdf6cdcc07646",
+      "frames": 58,
+      "ms": 2500,
+      "bytes": 85648
+    },
+    "401": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "66e88005d6fa31fb81b55ce1e51e34a20c810adcc9365d711a179899246b40fe",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 79500
+    },
+    "402": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "bf22f2dc4c6f8220eb9fbe53358d567bc12bd44d8b747f980cc1321e9ce361de",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 277654
+    },
+    "403": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ccc11e1dec43de6f9a53a2dddc4208993f5ce204cce0bcee468e5c7869338435",
+      "frames": 67,
+      "ms": 2792,
+      "bytes": 315919
+    },
+    "404": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "bee9a99ec6e7d6b18577de37f654d76618585b80cebb8b920edbda1b9da89856",
+      "frames": 62,
+      "ms": 2583,
+      "bytes": 352510
+    },
+    "405": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "d8215c002593f630146930358b55c20db278a0687e54fb6edba0803a04cfecac",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 399853
+    },
+    "406": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e027d1b8a5ef2c472b60cec6c24804627d7de1d0c6ad3c3169b2a35aef0b6c09",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 391997
+    },
+    "407": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "7a31ec5115b8e547224fbb05607b537713a7d708a86c366b5a9c37fd4ba429ef",
+      "frames": 69,
+      "ms": 2875,
+      "bytes": 292760
+    },
+    "408": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e2c5a1acde4e512bdfccd8c706733053bdb2c5bfc82970eae55a77d5092efd00",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 268455
+    },
+    "409": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "1d21de205856eb62822fc6e7f7feaaf428526ca7ec897f04beca13fa983d01a0",
+      "frames": 56,
+      "ms": 2333,
+      "bytes": 227081
+    },
+    "410": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "a11fcfa98d9892b838db441368fe47543409df349a8a6a988f154d14b2f56cea",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 211229
+    },
+    "411": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "674f18f076367067d2649cf09604aa700761075b58078074b30092ea4eaea987",
+      "frames": 49,
+      "ms": 2042,
+      "bytes": 351362
+    },
+    "412": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6c5c7e15b8543d5363cf18fb4323bc1f08c7fdfa93e769ecf151c80db56da6a6",
+      "frames": 42,
+      "ms": 1750,
+      "bytes": 161990
+    },
+    "413": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "6a0ef172df634aff21f7decca173b6b6a885090e4926105c5071db96c1849eba",
+      "frames": 69,
+      "ms": 2875,
+      "bytes": 276089
+    },
+    "415": {
+      "params": 1,
+      "source": "png",
+      "sha256": "84d4e1d2d5c909056b1dfd9b044b7e210ac6b2e462308c183c28c83f2fd9d96e",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7971
+    },
+    "416": {
+      "params": 1,
+      "source": "png",
+      "sha256": "84d4e1d2d5c909056b1dfd9b044b7e210ac6b2e462308c183c28c83f2fd9d96e",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7971
+    },
+    "417": {
+      "params": 1,
+      "source": "png",
+      "sha256": "84d4e1d2d5c909056b1dfd9b044b7e210ac6b2e462308c183c28c83f2fd9d96e",
+      "frames": 1,
+      "ms": 0,
+      "bytes": 7971
+    },
+    "472": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ac1f9a444d144409bb3ca7996ecc59df4d23ce441c604f7bb42e837eb8503cc3",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 261988
+    },
+    "474": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f34ff922640b5efa46cd03b155b5b95ed9296c0d782b320e506affbbf2cf5ef3",
+      "frames": 62,
+      "ms": 2583,
+      "bytes": 284469
+    },
+    "475": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "18a02d968bf05f92b474d23472aa6e381371f7cd0e3b904b496a9aea692e6ad6",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 428784
+    },
+    "476": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "31579289ccd6e57d9f96df8b2fbcab498f1928e44a7195ea280753f5247ca56c",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 386637
+    },
+    "477": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ef780ab1bedd21e8225e5ef4dfb961158f731dc78935fba7b03e1eb270b9b4c5",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 299627
+    },
+    "478": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "f2970ce4ac0c2bf45960c6ed3ba2e6d9bb9ed1d4cfd70302d9a85070752c2f04",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 212206
+    },
+    "479": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ec7c34a8c42db82fc94fdd02506d1575929a205367fb4fdbe44059f34036bc87",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 190073
+    },
+    "480": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "d94a8df9053c1fbeb799d55125e43e68c7cf879021b277bdab84a9e32fc958b5",
+      "frames": 64,
+      "ms": 2667,
+      "bytes": 276475
+    },
+    "481": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "50d4e9eb4bf02aef4b66cc78d2df79942df1287276862f4107184e26160cebae",
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 329517
+    },
+    "482": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "06b75ec2b3a9d617d2c01bb43cd26787e211fe073f6105fa92685c9ac0cac6af",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 258752
+    },
+    "483": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "64957b40f23e0c561367c599b079e8fb3c8c682fbb74f9d07647bb63f4fba9b0",
+      "frames": 42,
+      "ms": 1750,
+      "bytes": 175000
+    },
+    "484": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "9af42d8632e2451616421d0af864cf0baaa8360af020ee234eb1307af3845dbd",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 349272
+    },
+    "488": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "59cd3ab4e0645d7ec249ffd12e90a230cd041698d26561cc5c16809049409213",
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 300257
+    },
+    "489": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "b80e7e7034e0bab4b96b705b70b7c9a1ca2459dff17449226ed36cad0219220d",
+      "frames": 67,
+      "ms": 2792,
+      "bytes": 521555
+    },
+    "490": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "19a372251de0c4096040dd05d84659046deaea914187f888fac51ff13efc0660",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 353158
+    },
+    "494": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "e4cc484d20090dd6ac7ec6afd7c8fa4892e78f0ae7a1a49ecc4d387c38b789f7",
+      "frames": 62,
+      "ms": 2583,
+      "bytes": 382398
+    },
+    "495": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "babafd0deb3965630791ed57d30ea7d62de23c7d8bddc134f367ae65aacc403b",
+      "frames": 43,
+      "ms": 1792,
+      "bytes": 257860
+    },
+    "496": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "8c5c84924da2bdb39ac4dcc2ccd299ab58202989f8a93014569c18577d84d857",
+      "frames": 71,
+      "ms": 3000,
+      "bytes": 346232
+    },
+    "497": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "ccfef5824abb834d06b29b3a5297348333e25a4f40e8cb7b8330905c4354f313",
+      "frames": 64,
+      "ms": 2667,
+      "bytes": 375093
+    },
+    "498": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "677297bfc699af7d1e73ae6bd8282f1dd32e11b1ff498494e232b11050e13069",
+      "frames": 44,
+      "ms": 1833,
+      "bytes": 200207
+    },
+    "499": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "18e368beff2089a3f69f7b5231fae4c3d8cb4f7c645d45a4e79d439d51bf468d",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 411239
+    },
+    "500": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "86607bacb55ac6e3abdb62f0e64964980ea60cc53d1be5fa37638e37c5beab48",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 403315
+    },
+    "501": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "86607bacb55ac6e3abdb62f0e64964980ea60cc53d1be5fa37638e37c5beab48",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 403315
+    },
+    "502": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "86607bacb55ac6e3abdb62f0e64964980ea60cc53d1be5fa37638e37c5beab48",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 403315
+    },
+    "503": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "d0b05a608a76d07651f0262b64b022699b11435cdd930b3422a6c8df1c975754",
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 436335
+    },
+    "515": {
+      "params": 1,
+      "source": "apng",
+      "sha256": "4d41c1313fcd2045486bca5ae7b0105fd056b36dd989cfcf9f4f11dfcfd3a69d",
+      "frames": 75,
+      "ms": 3000,
+      "bytes": 383073
+    }
+  }
+}

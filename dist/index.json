@@ -1,0 +1,3052 @@
+{
+  "generated": "2026-12-26T19:35:20+00:00",
+  "count": 398,
+  "faces": {
+    "0": {
+      "width": 128,
+      "height": 128,
+      "frames": 41,
+      "ms": 1840,
+      "bytes": 171500,
+      "source": "apng"
+    },
+    "1": {
+      "width": 128,
+      "height": 128,
+      "frames": 31,
+      "ms": 1290,
+      "bytes": 131667,
+      "source": "apng"
+    },
+    "2": {
+      "width": 128,
+      "height": 128,
+      "frames": 56,
+      "ms": 2330,
+      "bytes": 271044,
+      "source": "apng"
+    },
+    "3": {
+      "width": 128,
+      "height": 128,
+      "frames": 29,
+      "ms": 1210,
+      "bytes": 131340,
+      "source": "apng"
+    },
+    "4": {
+      "width": 128,
+      "height": 128,
+      "frames": 29,
+      "ms": 1210,
+      "bytes": 144083,
+      "source": "apng"
+    },
+    "5": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 334596,
+      "source": "apng"
+    },
+    "6": {
+      "width": 128,
+      "height": 128,
+      "frames": 47,
+      "ms": 2500,
+      "bytes": 193920,
+      "source": "apng"
+    },
+    "7": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 204129,
+      "source": "apng"
+    },
+    "8": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 174189,
+      "source": "apng"
+    },
+    "9": {
+      "width": 128,
+      "height": 128,
+      "frames": 38,
+      "ms": 1670,
+      "bytes": 164142,
+      "source": "apng"
+    },
+    "10": {
+      "width": 128,
+      "height": 128,
+      "frames": 37,
+      "ms": 1540,
+      "bytes": 133368,
+      "source": "apng"
+    },
+    "11": {
+      "width": 128,
+      "height": 128,
+      "frames": 36,
+      "ms": 1500,
+      "bytes": 231576,
+      "source": "apng"
+    },
+    "12": {
+      "width": 128,
+      "height": 128,
+      "frames": 50,
+      "ms": 2080,
+      "bytes": 192910,
+      "source": "apng"
+    },
+    "13": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 137161,
+      "source": "apng"
+    },
+    "14": {
+      "width": 128,
+      "height": 128,
+      "frames": 51,
+      "ms": 2120,
+      "bytes": 200285,
+      "source": "apng"
+    },
+    "15": {
+      "width": 128,
+      "height": 128,
+      "frames": 36,
+      "ms": 1500,
+      "bytes": 142475,
+      "source": "apng"
+    },
+    "16": {
+      "width": 128,
+      "height": 128,
+      "frames": 26,
+      "ms": 1080,
+      "bytes": 110683,
+      "source": "apng"
+    },
+    "18": {
+      "width": 128,
+      "height": 128,
+      "frames": 40,
+      "ms": 1670,
+      "bytes": 205486,
+      "source": "apng"
+    },
+    "19": {
+      "width": 128,
+      "height": 128,
+      "frames": 54,
+      "ms": 2250,
+      "bytes": 263441,
+      "source": "apng"
+    },
+    "20": {
+      "width": 128,
+      "height": 128,
+      "frames": 56,
+      "ms": 2330,
+      "bytes": 223820,
+      "source": "apng"
+    },
+    "21": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 121414,
+      "source": "apng"
+    },
+    "22": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 172471,
+      "source": "apng"
+    },
+    "23": {
+      "width": 128,
+      "height": 128,
+      "frames": 73,
+      "ms": 3040,
+      "bytes": 260493,
+      "source": "apng"
+    },
+    "24": {
+      "width": 128,
+      "height": 128,
+      "frames": 37,
+      "ms": 1830,
+      "bytes": 232155,
+      "source": "apng"
+    },
+    "25": {
+      "width": 128,
+      "height": 128,
+      "frames": 68,
+      "ms": 2830,
+      "bytes": 242449,
+      "source": "apng"
+    },
+    "26": {
+      "width": 128,
+      "height": 128,
+      "frames": 41,
+      "ms": 1710,
+      "bytes": 174697,
+      "source": "apng"
+    },
+    "27": {
+      "width": 128,
+      "height": 128,
+      "frames": 38,
+      "ms": 1580,
+      "bytes": 138518,
+      "source": "apng"
+    },
+    "28": {
+      "width": 128,
+      "height": 128,
+      "frames": 29,
+      "ms": 1210,
+      "bytes": 117947,
+      "source": "apng"
+    },
+    "29": {
+      "width": 128,
+      "height": 128,
+      "frames": 40,
+      "ms": 1670,
+      "bytes": 138618,
+      "source": "apng"
+    },
+    "30": {
+      "width": 128,
+      "height": 128,
+      "frames": 23,
+      "ms": 960,
+      "bytes": 112458,
+      "source": "apng"
+    },
+    "31": {
+      "width": 128,
+      "height": 128,
+      "frames": 38,
+      "ms": 1580,
+      "bytes": 163844,
+      "source": "apng"
+    },
+    "32": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 208781,
+      "source": "apng"
+    },
+    "33": {
+      "width": 128,
+      "height": 128,
+      "frames": 40,
+      "ms": 1830,
+      "bytes": 168060,
+      "source": "apng"
+    },
+    "34": {
+      "width": 128,
+      "height": 128,
+      "frames": 25,
+      "ms": 1040,
+      "bytes": 93890,
+      "source": "apng"
+    },
+    "35": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 157515,
+      "source": "apng"
+    },
+    "36": {
+      "width": 128,
+      "height": 128,
+      "frames": 54,
+      "ms": 2250,
+      "bytes": 158033,
+      "source": "apng"
+    },
+    "37": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 9101,
+      "source": "png"
+    },
+    "38": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 205112,
+      "source": "apng"
+    },
+    "39": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 275920,
+      "source": "apng"
+    },
+    "41": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 2119
+    },
+    "42": {
+      "width": 56,
+      "height": 56,
+      "frames": 10,
+      "ms": 1920,
+      "bytes": 8995
+    },
+    "43": {
+      "width": 56,
+      "height": 56,
+      "frames": 2,
+      "ms": 660,
+      "bytes": 3666
+    },
+    "46": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8125,
+      "source": "png"
+    },
+    "49": {
+      "width": 128,
+      "height": 128,
+      "frames": 18,
+      "ms": 750,
+      "bytes": 63550,
+      "source": "apng"
+    },
+    "53": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 105371,
+      "source": "apng"
+    },
+    "54": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 895
+    },
+    "55": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1016
+    },
+    "56": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 5750,
+      "source": "png"
+    },
+    "57": {
+      "width": 128,
+      "height": 128,
+      "frames": 8,
+      "ms": 830,
+      "bytes": 25761
+    },
+    "59": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 75897,
+      "source": "apng"
+    },
+    "60": {
+      "width": 128,
+      "height": 128,
+      "frames": 40,
+      "ms": 1670,
+      "bytes": 144965,
+      "source": "apng"
+    },
+    "61": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1302
+    },
+    "62": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1051
+    },
+    "63": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 209258,
+      "source": "apng"
+    },
+    "64": {
+      "width": 128,
+      "height": 128,
+      "frames": 52,
+      "ms": 2170,
+      "bytes": 142746,
+      "source": "apng"
+    },
+    "66": {
+      "width": 128,
+      "height": 128,
+      "frames": 52,
+      "ms": 2170,
+      "bytes": 100931,
+      "source": "apng"
+    },
+    "67": {
+      "width": 128,
+      "height": 128,
+      "frames": 51,
+      "ms": 2670,
+      "bytes": 90562,
+      "source": "apng"
+    },
+    "69": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1205
+    },
+    "72": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 919
+    },
+    "74": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7960,
+      "source": "png"
+    },
+    "75": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7303,
+      "source": "png"
+    },
+    "76": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 135731,
+      "source": "apng"
+    },
+    "77": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 54214,
+      "source": "apng"
+    },
+    "78": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 57585,
+      "source": "apng"
+    },
+    "79": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 155552,
+      "source": "apng"
+    },
+    "85": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1614
+    },
+    "86": {
+      "width": 56,
+      "height": 56,
+      "frames": 7,
+      "ms": 980,
+      "bytes": 10397
+    },
+    "89": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 6985,
+      "source": "png"
+    },
+    "90": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1305
+    },
+    "91": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1164
+    },
+    "96": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 146922,
+      "source": "apng"
+    },
+    "97": {
+      "width": 128,
+      "height": 128,
+      "frames": 84,
+      "ms": 3500,
+      "bytes": 374179,
+      "source": "apng"
+    },
+    "98": {
+      "width": 128,
+      "height": 128,
+      "frames": 14,
+      "ms": 580,
+      "bytes": 59847,
+      "source": "apng"
+    },
+    "99": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 284885,
+      "source": "apng"
+    },
+    "100": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 340707,
+      "source": "apng"
+    },
+    "101": {
+      "width": 128,
+      "height": 128,
+      "frames": 25,
+      "ms": 1040,
+      "bytes": 112039,
+      "source": "apng"
+    },
+    "102": {
+      "width": 128,
+      "height": 128,
+      "frames": 61,
+      "ms": 2540,
+      "bytes": 229772,
+      "source": "apng"
+    },
+    "103": {
+      "width": 128,
+      "height": 128,
+      "frames": 61,
+      "ms": 2540,
+      "bytes": 236955,
+      "source": "apng"
+    },
+    "104": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 350987,
+      "source": "apng"
+    },
+    "105": {
+      "width": 128,
+      "height": 128,
+      "frames": 16,
+      "ms": 670,
+      "bytes": 66694,
+      "source": "apng"
+    },
+    "106": {
+      "width": 128,
+      "height": 128,
+      "frames": 64,
+      "ms": 2670,
+      "bytes": 240085,
+      "source": "apng"
+    },
+    "107": {
+      "width": 128,
+      "height": 128,
+      "frames": 52,
+      "ms": 2170,
+      "bytes": 183833,
+      "source": "apng"
+    },
+    "108": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 128108,
+      "source": "apng"
+    },
+    "109": {
+      "width": 128,
+      "height": 128,
+      "frames": 34,
+      "ms": 1420,
+      "bytes": 147697,
+      "source": "apng"
+    },
+    "110": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 192086,
+      "source": "apng"
+    },
+    "111": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 125075,
+      "source": "apng"
+    },
+    "112": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 6129,
+      "source": "png"
+    },
+    "113": {
+      "width": 128,
+      "height": 128,
+      "frames": 12,
+      "ms": 1450,
+      "bytes": 64372
+    },
+    "114": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 160884,
+      "source": "apng"
+    },
+    "115": {
+      "width": 128,
+      "height": 128,
+      "frames": 2,
+      "ms": 840,
+      "bytes": 8692
+    },
+    "116": {
+      "width": 128,
+      "height": 128,
+      "frames": 28,
+      "ms": 1170,
+      "bytes": 73465,
+      "source": "apng"
+    },
+    "117": {
+      "width": 128,
+      "height": 128,
+      "frames": 4,
+      "ms": 1000,
+      "bytes": 19022
+    },
+    "118": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 59400,
+      "source": "apng"
+    },
+    "119": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 57851,
+      "source": "apng"
+    },
+    "120": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 69401,
+      "source": "apng"
+    },
+    "121": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 64475,
+      "source": "apng"
+    },
+    "122": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 70504
+    },
+    "123": {
+      "width": 128,
+      "height": 128,
+      "frames": 20,
+      "ms": 830,
+      "bytes": 49223,
+      "source": "apng"
+    },
+    "124": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 68528,
+      "source": "apng"
+    },
+    "125": {
+      "width": 56,
+      "height": 56,
+      "frames": 18,
+      "ms": 1900,
+      "bytes": 22942
+    },
+    "126": {
+      "width": 56,
+      "height": 56,
+      "frames": 4,
+      "ms": 940,
+      "bytes": 6896
+    },
+    "127": {
+      "width": 56,
+      "height": 56,
+      "frames": 13,
+      "ms": 2770,
+      "bytes": 16429
+    },
+    "128": {
+      "width": 56,
+      "height": 56,
+      "frames": 4,
+      "ms": 710,
+      "bytes": 5488
+    },
+    "129": {
+      "width": 56,
+      "height": 56,
+      "frames": 13,
+      "ms": 1300,
+      "bytes": 21113
+    },
+    "130": {
+      "width": 56,
+      "height": 56,
+      "frames": 6,
+      "ms": 660,
+      "bytes": 8109
+    },
+    "131": {
+      "width": 56,
+      "height": 56,
+      "frames": 6,
+      "ms": 1900,
+      "bytes": 7832
+    },
+    "132": {
+      "width": 56,
+      "height": 56,
+      "frames": 2,
+      "ms": 660,
+      "bytes": 3532
+    },
+    "133": {
+      "width": 56,
+      "height": 56,
+      "frames": 5,
+      "ms": 1360,
+      "bytes": 7920
+    },
+    "134": {
+      "width": 56,
+      "height": 56,
+      "frames": 5,
+      "ms": 1500,
+      "bytes": 7665
+    },
+    "136": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1231
+    },
+    "137": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7960,
+      "source": "png"
+    },
+    "138": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1286
+    },
+    "139": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1214
+    },
+    "140": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1205
+    },
+    "141": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1077
+    },
+    "142": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 919
+    },
+    "143": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1412
+    },
+    "144": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7256,
+      "source": "png"
+    },
+    "145": {
+      "width": 128,
+      "height": 128,
+      "frames": 6,
+      "ms": 1400,
+      "bytes": 29007
+    },
+    "146": {
+      "width": 128,
+      "height": 128,
+      "frames": 52,
+      "ms": 2170,
+      "bytes": 88536,
+      "source": "apng"
+    },
+    "147": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8140,
+      "source": "png"
+    },
+    "148": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1007
+    },
+    "149": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1236
+    },
+    "150": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 940
+    },
+    "151": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1253
+    },
+    "152": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1209
+    },
+    "153": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 959
+    },
+    "154": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 993
+    },
+    "155": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1011
+    },
+    "156": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1164
+    },
+    "157": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1305
+    },
+    "158": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1529
+    },
+    "159": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1389
+    },
+    "160": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1192
+    },
+    "161": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1200
+    },
+    "162": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1224
+    },
+    "163": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1071
+    },
+    "164": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1157
+    },
+    "165": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1060
+    },
+    "166": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 975
+    },
+    "167": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1114
+    },
+    "168": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1051
+    },
+    "169": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 5607,
+      "source": "png"
+    },
+    "170": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 1489
+    },
+    "171": {
+      "width": 128,
+      "height": 128,
+      "frames": 20,
+      "ms": 830,
+      "bytes": 126543,
+      "source": "apng"
+    },
+    "172": {
+      "width": 128,
+      "height": 128,
+      "frames": 34,
+      "ms": 1670,
+      "bytes": 192960,
+      "source": "apng"
+    },
+    "173": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 322335,
+      "source": "apng"
+    },
+    "174": {
+      "width": 128,
+      "height": 128,
+      "frames": 38,
+      "ms": 1580,
+      "bytes": 159144,
+      "source": "apng"
+    },
+    "175": {
+      "width": 128,
+      "height": 128,
+      "frames": 28,
+      "ms": 1170,
+      "bytes": 119248,
+      "source": "apng"
+    },
+    "176": {
+      "width": 128,
+      "height": 128,
+      "frames": 18,
+      "ms": 1000,
+      "bytes": 65897,
+      "source": "apng"
+    },
+    "177": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 190557,
+      "source": "apng"
+    },
+    "178": {
+      "width": 128,
+      "height": 128,
+      "frames": 40,
+      "ms": 1670,
+      "bytes": 160260,
+      "source": "apng"
+    },
+    "179": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 125848,
+      "source": "apng"
+    },
+    "180": {
+      "width": 128,
+      "height": 128,
+      "frames": 46,
+      "ms": 1920,
+      "bytes": 187974
+    },
+    "181": {
+      "width": 128,
+      "height": 128,
+      "frames": 45,
+      "ms": 2000,
+      "bytes": 288359,
+      "source": "apng"
+    },
+    "182": {
+      "width": 128,
+      "height": 128,
+      "frames": 44,
+      "ms": 1830,
+      "bytes": 218466,
+      "source": "apng"
+    },
+    "183": {
+      "width": 128,
+      "height": 128,
+      "frames": 15,
+      "ms": 660,
+      "bytes": 76457,
+      "source": "apng"
+    },
+    "184": {
+      "width": 128,
+      "height": 128,
+      "frames": 8,
+      "ms": 750,
+      "bytes": 22595
+    },
+    "185": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 89741,
+      "source": "apng"
+    },
+    "186": {
+      "width": 56,
+      "height": 56,
+      "frames": 8,
+      "ms": 640,
+      "bytes": 11035
+    },
+    "187": {
+      "width": 128,
+      "height": 128,
+      "frames": 43,
+      "ms": 1790,
+      "bytes": 120156,
+      "source": "apng"
+    },
+    "188": {
+      "width": 128,
+      "height": 128,
+      "frames": 8,
+      "ms": 1590,
+      "bytes": 29673
+    },
+    "189": {
+      "width": 56,
+      "height": 56,
+      "frames": 4,
+      "ms": 320,
+      "bytes": 913
+    },
+    "190": {
+      "width": 128,
+      "height": 128,
+      "frames": 8,
+      "ms": 660,
+      "bytes": 24379
+    },
+    "191": {
+      "width": 56,
+      "height": 56,
+      "frames": 4,
+      "ms": 320,
+      "bytes": 6869
+    },
+    "192": {
+      "width": 128,
+      "height": 128,
+      "frames": 9,
+      "ms": 900,
+      "bytes": 24800
+    },
+    "193": {
+      "width": 128,
+      "height": 128,
+      "frames": 15,
+      "ms": 1500,
+      "bytes": 45408
+    },
+    "194": {
+      "width": 128,
+      "height": 128,
+      "frames": 12,
+      "ms": 1200,
+      "bytes": 38565
+    },
+    "197": {
+      "width": 128,
+      "height": 128,
+      "frames": 6,
+      "ms": 160,
+      "bytes": 17770
+    },
+    "198": {
+      "width": 128,
+      "height": 128,
+      "frames": 10,
+      "ms": 1300,
+      "bytes": 32216
+    },
+    "199": {
+      "width": 128,
+      "height": 128,
+      "frames": 7,
+      "ms": 700,
+      "bytes": 35568
+    },
+    "200": {
+      "width": 128,
+      "height": 128,
+      "frames": 18,
+      "ms": 1800,
+      "bytes": 46773
+    },
+    "201": {
+      "width": 128,
+      "height": 128,
+      "frames": 15,
+      "ms": 2200,
+      "bytes": 35660,
+      "source": "apng"
+    },
+    "202": {
+      "width": 128,
+      "height": 128,
+      "frames": 15,
+      "ms": 1500,
+      "bytes": 21816
+    },
+    "203": {
+      "width": 128,
+      "height": 128,
+      "frames": 9,
+      "ms": 1000,
+      "bytes": 21357
+    },
+    "204": {
+      "width": 128,
+      "height": 128,
+      "frames": 9,
+      "ms": 900,
+      "bytes": 18830
+    },
+    "205": {
+      "width": 128,
+      "height": 128,
+      "frames": 20,
+      "ms": 2000,
+      "bytes": 58251
+    },
+    "206": {
+      "width": 128,
+      "height": 128,
+      "frames": 18,
+      "ms": 1800,
+      "bytes": 63874
+    },
+    "207": {
+      "width": 128,
+      "height": 128,
+      "frames": 9,
+      "ms": 900,
+      "bytes": 36144
+    },
+    "208": {
+      "width": 128,
+      "height": 128,
+      "frames": 18,
+      "ms": 2200,
+      "bytes": 47439
+    },
+    "210": {
+      "width": 128,
+      "height": 128,
+      "frames": 14,
+      "ms": 1400,
+      "bytes": 63850
+    },
+    "211": {
+      "width": 128,
+      "height": 128,
+      "frames": 12,
+      "ms": 1700,
+      "bytes": 50860
+    },
+    "212": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 2340,
+      "bytes": 97736,
+      "source": "apng"
+    },
+    "214": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 919,
+      "format": "png"
+    },
+    "215": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 1236,
+      "format": "png"
+    },
+    "216": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 1030,
+      "format": "png"
+    },
+    "217": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 1124,
+      "format": "png"
+    },
+    "218": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 1045,
+      "format": "png"
+    },
+    "219": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 959,
+      "format": "png"
+    },
+    "220": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 1243,
+      "format": "png"
+    },
+    "221": {
+      "width": 56,
+      "height": 56,
+      "frames": 1,
+      "ms": 0,
+      "bytes": 1174,
+      "format": "png"
+    },
+    "245": {
+      "width": 128,
+      "height": 128,
+      "frames": 8,
+      "ms": 800,
+      "bytes": 40531
+    },
+    "246": {
+      "width": 128,
+      "height": 128,
+      "frames": 6,
+      "ms": 600,
+      "bytes": 24014
+    },
+    "261": {
+      "width": 128,
+      "height": 128,
+      "frames": 10,
+      "ms": 1000,
+      "bytes": 41116
+    },
+    "262": {
+      "width": 128,
+      "height": 128,
+      "frames": 18,
+      "ms": 750,
+      "bytes": 75409,
+      "source": "apng"
+    },
+    "263": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 317539,
+      "source": "apng"
+    },
+    "264": {
+      "width": 128,
+      "height": 128,
+      "frames": 50,
+      "ms": 2080,
+      "bytes": 255256,
+      "source": "apng"
+    },
+    "265": {
+      "width": 128,
+      "height": 128,
+      "frames": 42,
+      "ms": 2340,
+      "bytes": 183369,
+      "source": "apng"
+    },
+    "266": {
+      "width": 128,
+      "height": 128,
+      "frames": 54,
+      "ms": 2250,
+      "bytes": 234369,
+      "source": "apng"
+    },
+    "267": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 275552,
+      "source": "apng"
+    },
+    "268": {
+      "width": 128,
+      "height": 128,
+      "frames": 58,
+      "ms": 2420,
+      "bytes": 275620,
+      "source": "apng"
+    },
+    "269": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 263626,
+      "source": "apng"
+    },
+    "270": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 275005,
+      "source": "apng"
+    },
+    "271": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 360486,
+      "source": "apng"
+    },
+    "272": {
+      "width": 128,
+      "height": 128,
+      "frames": 67,
+      "ms": 3000,
+      "bytes": 186089,
+      "source": "apng"
+    },
+    "273": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7405,
+      "source": "png"
+    },
+    "277": {
+      "width": 128,
+      "height": 128,
+      "frames": 16,
+      "ms": 670,
+      "bytes": 109909,
+      "source": "apng"
+    },
+    "281": {
+      "width": 128,
+      "height": 128,
+      "frames": 14,
+      "ms": 580,
+      "bytes": 52978,
+      "source": "apng"
+    },
+    "282": {
+      "width": 128,
+      "height": 128,
+      "frames": 33,
+      "ms": 1500,
+      "bytes": 122392,
+      "source": "apng"
+    },
+    "283": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 197338,
+      "source": "apng"
+    },
+    "284": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 278742,
+      "source": "apng"
+    },
+    "285": {
+      "width": 128,
+      "height": 128,
+      "frames": 20,
+      "ms": 830,
+      "bytes": 99113,
+      "source": "apng"
+    },
+    "286": {
+      "width": 128,
+      "height": 128,
+      "frames": 58,
+      "ms": 2420,
+      "bytes": 256934,
+      "source": "apng"
+    },
+    "287": {
+      "width": 128,
+      "height": 128,
+      "frames": 53,
+      "ms": 2500,
+      "bytes": 238459,
+      "source": "apng"
+    },
+    "288": {
+      "width": 128,
+      "height": 128,
+      "frames": 29,
+      "ms": 1500,
+      "bytes": 152187
+    },
+    "289": {
+      "width": 128,
+      "height": 128,
+      "frames": 37,
+      "ms": 2340,
+      "bytes": 186196,
+      "source": "apng"
+    },
+    "293": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 335565,
+      "source": "apng"
+    },
+    "294": {
+      "width": 128,
+      "height": 128,
+      "frames": 16,
+      "ms": 670,
+      "bytes": 90173,
+      "source": "apng"
+    },
+    "295": {
+      "width": 128,
+      "height": 128,
+      "frames": 67,
+      "ms": 2790,
+      "bytes": 342884,
+      "source": "apng"
+    },
+    "296": {
+      "width": 128,
+      "height": 128,
+      "frames": 7,
+      "ms": 1900,
+      "bytes": 27514
+    },
+    "297": {
+      "width": 128,
+      "height": 128,
+      "frames": 34,
+      "ms": 1580,
+      "bytes": 119664,
+      "source": "apng"
+    },
+    "298": {
+      "width": 128,
+      "height": 128,
+      "frames": 49,
+      "ms": 2040,
+      "bytes": 191175,
+      "source": "apng"
+    },
+    "299": {
+      "width": 128,
+      "height": 128,
+      "frames": 37,
+      "ms": 2130,
+      "bytes": 174704,
+      "source": "apng"
+    },
+    "300": {
+      "width": 128,
+      "height": 128,
+      "frames": 64,
+      "ms": 2670,
+      "bytes": 251307,
+      "source": "apng"
+    },
+    "301": {
+      "width": 128,
+      "height": 128,
+      "frames": 55,
+      "ms": 2540,
+      "bytes": 236317
+    },
+    "302": {
+      "width": 128,
+      "height": 128,
+      "frames": 58,
+      "ms": 2420,
+      "bytes": 288518,
+      "source": "apng"
+    },
+    "303": {
+      "width": 128,
+      "height": 128,
+      "frames": 58,
+      "ms": 2420,
+      "bytes": 288171,
+      "source": "apng"
+    },
+    "304": {
+      "width": 128,
+      "height": 128,
+      "frames": 17,
+      "ms": 2200,
+      "bytes": 33082
+    },
+    "305": {
+      "width": 128,
+      "height": 128,
+      "frames": 34,
+      "ms": 1420,
+      "bytes": 147253,
+      "source": "apng"
+    },
+    "306": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8759,
+      "source": "png"
+    },
+    "307": {
+      "width": 128,
+      "height": 128,
+      "frames": 16,
+      "ms": 670,
+      "bytes": 87982,
+      "source": "apng"
+    },
+    "311": {
+      "width": 128,
+      "height": 128,
+      "frames": 16,
+      "ms": 670,
+      "bytes": 104971,
+      "source": "apng"
+    },
+    "312": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 104374,
+      "source": "apng"
+    },
+    "313": {
+      "width": 128,
+      "height": 128,
+      "frames": 9,
+      "ms": 1000,
+      "bytes": 63495
+    },
+    "314": {
+      "width": 128,
+      "height": 128,
+      "frames": 24,
+      "ms": 1000,
+      "bytes": 100234,
+      "source": "apng"
+    },
+    "315": {
+      "width": 128,
+      "height": 128,
+      "frames": 10,
+      "ms": 1000,
+      "bytes": 25917
+    },
+    "316": {
+      "width": 56,
+      "height": 56,
+      "frames": 21,
+      "ms": 2100,
+      "bytes": 39686
+    },
+    "317": {
+      "width": 128,
+      "height": 128,
+      "frames": 64,
+      "ms": 2670,
+      "bytes": 397337,
+      "source": "apng"
+    },
+    "318": {
+      "width": 128,
+      "height": 128,
+      "frames": 58,
+      "ms": 2420,
+      "bytes": 294022,
+      "source": "apng"
+    },
+    "319": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 232264,
+      "source": "apng"
+    },
+    "320": {
+      "width": 128,
+      "height": 128,
+      "frames": 36,
+      "ms": 1500,
+      "bytes": 179187,
+      "source": "apng"
+    },
+    "321": {
+      "width": 128,
+      "height": 128,
+      "frames": 10,
+      "ms": 1000,
+      "bytes": 43072
+    },
+    "322": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 215684
+    },
+    "323": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 257308,
+      "source": "apng"
+    },
+    "324": {
+      "width": 128,
+      "height": 128,
+      "frames": 108,
+      "ms": 4670,
+      "bytes": 544834,
+      "source": "apng"
+    },
+    "325": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 419333,
+      "source": "apng"
+    },
+    "326": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8481,
+      "source": "png"
+    },
+    "327": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 4461
+    },
+    "328": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 6381
+    },
+    "329": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 6378
+    },
+    "330": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7689
+    },
+    "331": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7948
+    },
+    "332": {
+      "width": 128,
+      "height": 128,
+      "frames": 44,
+      "ms": 2200,
+      "bytes": 270957
+    },
+    "333": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7173,
+      "source": "png"
+    },
+    "334": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 9036,
+      "source": "png"
+    },
+    "335": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 6360
+    },
+    "336": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 10630,
+      "source": "png"
+    },
+    "337": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 325993,
+      "source": "apng"
+    },
+    "338": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 382738,
+      "source": "apng"
+    },
+    "339": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 231663,
+      "source": "apng"
+    },
+    "340": {
+      "width": 128,
+      "height": 128,
+      "frames": 33,
+      "ms": 3300,
+      "bytes": 119290
+    },
+    "341": {
+      "width": 128,
+      "height": 128,
+      "frames": 69,
+      "ms": 2870,
+      "bytes": 357245,
+      "source": "apng"
+    },
+    "342": {
+      "width": 128,
+      "height": 128,
+      "frames": 92,
+      "ms": 3830,
+      "bytes": 492899,
+      "source": "apng"
+    },
+    "343": {
+      "width": 128,
+      "height": 128,
+      "frames": 44,
+      "ms": 2000,
+      "bytes": 184204,
+      "source": "apng"
+    },
+    "344": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8539
+    },
+    "345": {
+      "width": 128,
+      "height": 128,
+      "frames": 71,
+      "ms": 2960,
+      "bytes": 379261,
+      "source": "apng"
+    },
+    "346": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 221916,
+      "source": "apng"
+    },
+    "347": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7780,
+      "source": "png"
+    },
+    "348": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7800
+    },
+    "349": {
+      "width": 128,
+      "height": 128,
+      "frames": 69,
+      "ms": 3000,
+      "bytes": 358037,
+      "source": "apng"
+    },
+    "350": {
+      "width": 128,
+      "height": 128,
+      "frames": 57,
+      "ms": 2410,
+      "bytes": 293798,
+      "source": "apng"
+    },
+    "351": {
+      "width": 128,
+      "height": 128,
+      "frames": 56,
+      "ms": 2330,
+      "bytes": 274218,
+      "source": "apng"
+    },
+    "352": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 298972,
+      "source": "apng"
+    },
+    "353": {
+      "width": 128,
+      "height": 128,
+      "frames": 64,
+      "ms": 2670,
+      "bytes": 283978,
+      "source": "apng"
+    },
+    "354": {
+      "width": 128,
+      "height": 128,
+      "frames": 65,
+      "ms": 2710,
+      "bytes": 325964,
+      "source": "apng"
+    },
+    "355": {
+      "width": 128,
+      "height": 128,
+      "frames": 47,
+      "ms": 1960,
+      "bytes": 204331,
+      "source": "apng"
+    },
+    "356": {
+      "width": 128,
+      "height": 128,
+      "frames": 66,
+      "ms": 2750,
+      "bytes": 370043,
+      "source": "apng"
+    },
+    "357": {
+      "width": 128,
+      "height": 128,
+      "frames": 62,
+      "ms": 2580,
+      "bytes": 209857,
+      "source": "apng"
+    },
+    "358": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 5429,
+      "source": "png"
+    },
+    "359": {
+      "width": 200,
+      "height": 200,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 13411,
+      "source": "png"
+    },
+    "360": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 156812,
+      "source": "apng"
+    },
+    "361": {
+      "width": 128,
+      "height": 128,
+      "frames": 56,
+      "ms": 2330,
+      "bytes": 147438,
+      "source": "apng"
+    },
+    "362": {
+      "width": 128,
+      "height": 128,
+      "frames": 62,
+      "ms": 2580,
+      "bytes": 278530,
+      "source": "apng"
+    },
+    "363": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 202184,
+      "source": "apng"
+    },
+    "364": {
+      "width": 128,
+      "height": 128,
+      "frames": 63,
+      "ms": 2620,
+      "bytes": 235854,
+      "source": "apng"
+    },
+    "365": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 228463,
+      "source": "apng"
+    },
+    "366": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 303153,
+      "source": "apng"
+    },
+    "367": {
+      "width": 128,
+      "height": 128,
+      "frames": 69,
+      "ms": 2870,
+      "bytes": 223601,
+      "source": "apng"
+    },
+    "368": {
+      "width": 128,
+      "height": 128,
+      "frames": 67,
+      "ms": 2790,
+      "bytes": 151953,
+      "source": "apng"
+    },
+    "369": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 141618,
+      "source": "apng"
+    },
+    "370": {
+      "width": 128,
+      "height": 128,
+      "frames": 70,
+      "ms": 2920,
+      "bytes": 298924,
+      "source": "apng"
+    },
+    "371": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 146443,
+      "source": "apng"
+    },
+    "372": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 186769,
+      "source": "apng"
+    },
+    "373": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 267678,
+      "source": "apng"
+    },
+    "374": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 185033,
+      "source": "apng"
+    },
+    "375": {
+      "width": 128,
+      "height": 128,
+      "frames": 57,
+      "ms": 2370,
+      "bytes": 126997,
+      "source": "apng"
+    },
+    "376": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 145676,
+      "source": "apng"
+    },
+    "377": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 100045,
+      "source": "apng"
+    },
+    "378": {
+      "width": 128,
+      "height": 128,
+      "frames": 68,
+      "ms": 3000,
+      "bytes": 169231,
+      "source": "apng"
+    },
+    "379": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 196084,
+      "source": "apng"
+    },
+    "380": {
+      "width": 128,
+      "height": 128,
+      "frames": 54,
+      "ms": 2580,
+      "bytes": 130312,
+      "source": "apng"
+    },
+    "381": {
+      "width": 128,
+      "height": 126,
+      "frames": 66,
+      "ms": 2790,
+      "bytes": 119661,
+      "source": "apng"
+    },
+    "382": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 188035,
+      "source": "apng"
+    },
+    "383": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 150614,
+      "source": "apng"
+    },
+    "384": {
+      "width": 128,
+      "height": 128,
+      "frames": 50,
+      "ms": 2080,
+      "bytes": 194975,
+      "source": "apng"
+    },
+    "385": {
+      "width": 128,
+      "height": 128,
+      "frames": 44,
+      "ms": 1830,
+      "bytes": 205400,
+      "source": "apng"
+    },
+    "386": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 275968,
+      "source": "apng"
+    },
+    "387": {
+      "width": 128,
+      "height": 128,
+      "frames": 32,
+      "ms": 1330,
+      "bytes": 116373,
+      "source": "apng"
+    },
+    "388": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 209648,
+      "source": "apng"
+    },
+    "389": {
+      "width": 128,
+      "height": 128,
+      "frames": 70,
+      "ms": 2920,
+      "bytes": 211504,
+      "source": "apng"
+    },
+    "390": {
+      "width": 128,
+      "height": 128,
+      "frames": 70,
+      "ms": 2920,
+      "bytes": 239238,
+      "source": "apng"
+    },
+    "391": {
+      "width": 128,
+      "height": 128,
+      "frames": 70,
+      "ms": 2920,
+      "bytes": 244703,
+      "source": "apng"
+    },
+    "392": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8003,
+      "source": "png"
+    },
+    "393": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8003,
+      "source": "png"
+    },
+    "394": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 8003,
+      "source": "png"
+    },
+    "395": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 365735,
+      "source": "apng"
+    },
+    "396": {
+      "width": 128,
+      "height": 128,
+      "frames": 70,
+      "ms": 2920,
+      "bytes": 191643,
+      "source": "apng"
+    },
+    "397": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 312122,
+      "source": "apng"
+    },
+    "398": {
+      "width": 128,
+      "height": 128,
+      "frames": 65,
+      "ms": 2710,
+      "bytes": 125593,
+      "source": "apng"
+    },
+    "399": {
+      "width": 128,
+      "height": 128,
+      "frames": 55,
+      "ms": 2500,
+      "bytes": 115100,
+      "source": "apng"
+    },
+    "400": {
+      "width": 128,
+      "height": 128,
+      "frames": 58,
+      "ms": 2500,
+      "bytes": 85648,
+      "source": "apng"
+    },
+    "401": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 79500,
+      "source": "apng"
+    },
+    "402": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 277654,
+      "source": "apng"
+    },
+    "403": {
+      "width": 128,
+      "height": 128,
+      "frames": 67,
+      "ms": 2790,
+      "bytes": 315919,
+      "source": "apng"
+    },
+    "404": {
+      "width": 128,
+      "height": 128,
+      "frames": 62,
+      "ms": 2580,
+      "bytes": 352510,
+      "source": "apng"
+    },
+    "405": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 399853,
+      "source": "apng"
+    },
+    "406": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 391997,
+      "source": "apng"
+    },
+    "407": {
+      "width": 128,
+      "height": 128,
+      "frames": 69,
+      "ms": 2870,
+      "bytes": 292760,
+      "source": "apng"
+    },
+    "408": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 268455,
+      "source": "apng"
+    },
+    "409": {
+      "width": 128,
+      "height": 128,
+      "frames": 56,
+      "ms": 2330,
+      "bytes": 227081,
+      "source": "apng"
+    },
+    "410": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 211229,
+      "source": "apng"
+    },
+    "411": {
+      "width": 128,
+      "height": 128,
+      "frames": 49,
+      "ms": 2040,
+      "bytes": 351362,
+      "source": "apng"
+    },
+    "412": {
+      "width": 128,
+      "height": 128,
+      "frames": 42,
+      "ms": 1750,
+      "bytes": 161990,
+      "source": "apng"
+    },
+    "413": {
+      "width": 128,
+      "height": 128,
+      "frames": 69,
+      "ms": 2870,
+      "bytes": 276089,
+      "source": "apng"
+    },
+    "415": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7971,
+      "source": "png"
+    },
+    "416": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7971,
+      "source": "png"
+    },
+    "417": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 40,
+      "bytes": 7971,
+      "source": "png"
+    },
+    "419": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 6049
+    },
+    "420": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 6049
+    },
+    "421": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 6049
+    },
+    "422": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 7516
+    },
+    "423": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 6143
+    },
+    "424": {
+      "width": 128,
+      "height": 128,
+      "frames": 5,
+      "ms": 160,
+      "bytes": 24521
+    },
+    "425": {
+      "width": 128,
+      "height": 128,
+      "frames": 56,
+      "ms": 1860,
+      "bytes": 220975
+    },
+    "426": {
+      "width": 128,
+      "height": 128,
+      "frames": 73,
+      "ms": 2430,
+      "bytes": 357550
+    },
+    "427": {
+      "width": 128,
+      "height": 128,
+      "frames": 135,
+      "ms": 4510,
+      "bytes": 665797
+    },
+    "428": {
+      "width": 128,
+      "height": 128,
+      "frames": 108,
+      "ms": 3610,
+      "bytes": 530428
+    },
+    "429": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 5889
+    },
+    "430": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 5889
+    },
+    "431": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 5889
+    },
+    "432": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 6426
+    },
+    "450": {
+      "width": 128,
+      "height": 128,
+      "frames": 86,
+      "ms": 2860,
+      "bytes": 261833
+    },
+    "451": {
+      "width": 128,
+      "height": 128,
+      "frames": 70,
+      "ms": 2330,
+      "bytes": 247419
+    },
+    "452": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 304578
+    },
+    "453": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 323113
+    },
+    "454": {
+      "width": 128,
+      "height": 128,
+      "frames": 86,
+      "ms": 2860,
+      "bytes": 304318
+    },
+    "455": {
+      "width": 128,
+      "height": 128,
+      "frames": 83,
+      "ms": 2760,
+      "bytes": 251929
+    },
+    "456": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 319866
+    },
+    "457": {
+      "width": 128,
+      "height": 128,
+      "frames": 88,
+      "ms": 2930,
+      "bytes": 267649
+    },
+    "458": {
+      "width": 128,
+      "height": 128,
+      "frames": 89,
+      "ms": 2960,
+      "bytes": 266249
+    },
+    "459": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 396191
+    },
+    "460": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 310616
+    },
+    "461": {
+      "width": 128,
+      "height": 128,
+      "frames": 89,
+      "ms": 2960,
+      "bytes": 306771
+    },
+    "462": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 331659
+    },
+    "463": {
+      "width": 128,
+      "height": 128,
+      "frames": 76,
+      "ms": 2530,
+      "bytes": 263072
+    },
+    "464": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 464264
+    },
+    "465": {
+      "width": 128,
+      "height": 128,
+      "frames": 89,
+      "ms": 2960,
+      "bytes": 373768
+    },
+    "466": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 300259
+    },
+    "467": {
+      "width": 128,
+      "height": 128,
+      "frames": 89,
+      "ms": 2960,
+      "bytes": 374522
+    },
+    "468": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 383467
+    },
+    "469": {
+      "width": 128,
+      "height": 128,
+      "frames": 90,
+      "ms": 3010,
+      "bytes": 346924
+    },
+    "470": {
+      "width": 128,
+      "height": 128,
+      "frames": 1,
+      "ms": 100,
+      "bytes": 6652
+    },
+    "472": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 261988,
+      "source": "apng"
+    },
+    "474": {
+      "width": 128,
+      "height": 128,
+      "frames": 62,
+      "ms": 2580,
+      "bytes": 284469,
+      "source": "apng"
+    },
+    "475": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 428784,
+      "source": "apng"
+    },
+    "476": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 386637,
+      "source": "apng"
+    },
+    "477": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 299627,
+      "source": "apng"
+    },
+    "478": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 212206,
+      "source": "apng"
+    },
+    "479": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 190073,
+      "source": "apng"
+    },
+    "480": {
+      "width": 128,
+      "height": 128,
+      "frames": 64,
+      "ms": 2670,
+      "bytes": 276475,
+      "source": "apng"
+    },
+    "481": {
+      "width": 128,
+      "height": 128,
+      "frames": 60,
+      "ms": 2500,
+      "bytes": 329517,
+      "source": "apng"
+    },
+    "482": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 258752,
+      "source": "apng"
+    },
+    "483": {
+      "width": 128,
+      "height": 128,
+      "frames": 42,
+      "ms": 1750,
+      "bytes": 175000,
+      "source": "apng"
+    },
+    "484": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 349272,
+      "source": "apng"
+    },
+    "488": {
+      "width": 128,
+      "height": 128,
+      "frames": 48,
+      "ms": 2000,
+      "bytes": 300257,
+      "source": "apng"
+    },
+    "489": {
+      "width": 128,
+      "height": 128,
+      "frames": 67,
+      "ms": 2790,
+      "bytes": 521555,
+      "source": "apng"
+    },
+    "490": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 353158,
+      "source": "apng"
+    },
+    "494": {
+      "width": 128,
+      "height": 128,
+      "frames": 62,
+      "ms": 2580,
+      "bytes": 382398,
+      "source": "apng"
+    },
+    "495": {
+      "width": 128,
+      "height": 128,
+      "frames": 43,
+      "ms": 1790,
+      "bytes": 257860,
+      "source": "apng"
+    },
+    "496": {
+      "width": 128,
+      "height": 128,
+      "frames": 71,
+      "ms": 3000,
+      "bytes": 346232,
+      "source": "apng"
+    },
+    "497": {
+      "width": 128,
+      "height": 128,
+      "frames": 64,
+      "ms": 2670,
+      "bytes": 375093,
+      "source": "apng"
+    },
+    "498": {
+      "width": 128,
+      "height": 128,
+      "frames": 44,
+      "ms": 1830,
+      "bytes": 200207,
+      "source": "apng"
+    },
+    "499": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 411239,
+      "source": "apng"
+    },
+    "500": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 403315,
+      "source": "apng"
+    },
+    "501": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 403315,
+      "source": "apng"
+    },
+    "502": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 403315,
+      "source": "apng"
+    },
+    "503": {
+      "width": 128,
+      "height": 128,
+      "frames": 72,
+      "ms": 3000,
+      "bytes": 436335,
+      "source": "apng"
+    },
+    "515": {
+      "width": 128,
+      "height": 128,
+      "frames": 75,
+      "ms": 3000,
+      "bytes": 383073,
+      "source": "apng"
+    }
+  }
+}
